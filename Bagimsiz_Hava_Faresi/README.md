@@ -1,0 +1,30 @@
+# Bagimsiz Hava Faresi
+
+El hareketleriyle mouse kontrolü sağlar. Göz takibi sistemi yoktur. Program açıldığında el faresi otomatik olarak çalışır.
+
+## Başlatma
+
+`baslat.bat` dosyasına çift tıklayın. İlk açılışta gerekli Python paketleri ve el takip modeli otomatik indirilir. Kamera izni gereklidir.
+
+## Manuel Kurulum
+
+```
+pip install -r requirements.txt
+python hava_faresi.py
+```
+
+Gereksinimler: Windows, Python 3.13, webcam.
+
+## Kontroller
+
+- `ESC`: Tek basışta programı, kamerayı ve tüm sistemi kapatır.
+- `+` veya `=`: Hassasiyeti 0.1 artırır.
+- `-`: Hassasiyeti 0.1 azaltır.
+- Hassasiyet aralığı: 0.2x–3.0x.
+- `A`: El faresi modunu açıp kapatır. Program ilk açıldığında mod zaten açıktır.
+- `0`: El faresi modunu kapatır.
+- İşaret parmağını hareket ettirerek imleci yönetin.
+- Başparmak ve işaret parmağını kısa süre birleştirip ayırarak sol tıklayın.
+- İki parmak birleşikken elinizi yukarı/aşağı hareket ettirerek kaydırın.
+
+Mouse hareketi Windows üzerinde `ctypes` ile gerçekleştirilir.
