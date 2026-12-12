@@ -4,7 +4,7 @@ El hareketleriyle mouse kontrolü sağlar. Göz takibi sistemi yoktur. Program a
 
 ## Başlatma
 
-`baslat.bat` dosyasına çift tıklayın. İlk açılışta gerekli Python paketleri ve el takip modeli otomatik indirilir. Kamera izni gereklidir.
+`baslat.bat` dosyasına çift tıklayın. Eksik Python paketleri yalnızca ilk açılışta kurulur. El takip modeli (`hand_landmarker.task`) depoda hazır gelir; silinirse program açılırken otomatik indirir. Kamera izni gereklidir.
 
 ## Manuel Kurulum
 
@@ -13,7 +13,7 @@ pip install -r requirements.txt
 python hava_faresi.py
 ```
 
-Gereksinimler: Windows, Python 3.13, webcam.
+Gereksinimler: Windows, Python 3.10–3.13 (`baslat.bat` kurulu olanı kendisi bulur), webcam.
 
 ## Kontroller
 
